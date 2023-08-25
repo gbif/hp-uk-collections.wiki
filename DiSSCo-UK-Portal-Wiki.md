@@ -13,7 +13,7 @@ Two files need to be updated to add a block:
 The navigation can be updated in the [navigation.yml](https://github.com/gbif/hp-uk-collections/blob/master/_data/navigation.yml) file
 
 # Specimen and Institution Filters
-The filters used for the specimen and institution pages can be updated in the [config.js](https://github.com/gbif/hp-uk-collections/blob/master/_includes/js/config.js) file (e.g. this is where you could add a filter to exclude an institution from the portal if they were to request this)
+The filters used for the [specimen](https://data.dissco-uk.org/specimen/search) and [institution](https://data.dissco-uk.org/institution/search) pages can be updated in the [config.js](https://github.com/gbif/hp-uk-collections/blob/master/_includes/js/config.js) file (e.g. this is where you could add a filter to exclude an institution from the portal if they were to request this)
 
 # CSS
 CSS can be changed [here](https://github.com/gbif/hp-uk-collections/blob/master/_sass/_main.scss)
