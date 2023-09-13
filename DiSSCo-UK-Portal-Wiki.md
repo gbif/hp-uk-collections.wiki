@@ -24,3 +24,8 @@ GBIF have two places for documentation:
 2. [Getting Started](https://github.com/gbif/hosted-portals/tree/main/getting-started)
 
 For help from GBIF, you can post issues in [this repo](https://github.com/gbif/hp-uk-collections/issues) or on the [hosted portal GitHub](https://github.com/gbif/hosted-portals/issues)
+
+# Site Updates
+Changes made to the github repo will appear on the [staging site](https://uk-collections.hp.gbif-staging.org/). To make them available on the [live site](https://data.dissco-uk.org/), you need to [make a release](https://docs.github.com/en/github/administering-a-repository/managing-releases-in-a-repository).
+
+More details on updating the site can be found [here](https://github.com/gbif/hosted-portals/tree/main/getting-started).
